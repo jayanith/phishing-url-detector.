@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,specificity,false_positive_rate,roc_auc,tn,fp,fn,tp
+xgboost_cnn_hybrid,0.9975333333333334,1.0,0.9950666666666667,0.9975272338434806,1.0,0.0,0.99833408,7500,0,37,7463

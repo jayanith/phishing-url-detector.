@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,specificity,false_positive_rate,roc_auc,tn,fp,fn,tp
+7_model_ensemble,0.9946666666666667,0.9995960140048479,0.9897333333333334,0.9946402251105454,0.9996,0.0004,0.9983244266666668,7497,3,77,7423
